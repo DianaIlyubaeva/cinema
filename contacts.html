@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Кинотеатр Lumière — афиша, расписание сеансов и онлайн-бронирование мест (учебный проект).">
+<title>Контакты — Кинотеатр Lumière</title>
+<link rel="icon" href="images/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><img src="images/logo.svg" alt="Логотип"><b>Lumi<span>ère</span></b></a>
+    <button class="burger" id="burger" aria-label="Меню">☰</button>
+    <ul class="nav-links" id="navLinks"><li><a href="index.html">Главная</a></li><li><a href="movies.html">Фильмы</a></li><li><a href="schedule.html">Расписание</a></li><li><a href="contacts.html" class="active">Контакты</a></li></ul>
+  </div>
+</header>
+
+<main class="container">
+  <div class="page-title"><h1>Контакты</h1><p>Мы всегда рады ответить на ваши вопросы.</p></div>
+  <section class="two" style="padding-top:28px">
+    <div class="panel">
+      <ul class="info-list">
+        <li><b>Адрес</b>г. Кызылорда, ул. Примерная, 1</li>
+        <li><b>Телефон</b>+7 (700) 000-00-00</li>
+        <li><b>Email</b>info@lumiere.example</li>
+        <li><b>Режим работы</b>Ежедневно с 10:00 до 00:00</li>
+      </ul>
+    </div>
+    <form class="panel form" id="contactForm" novalidate>
+      <div class="row"><label for="name">Имя</label><input id="name" type="text" placeholder="Ваше имя"><div class="err" id="errName"></div></div>
+      <div class="row"><label for="email">Email</label><input id="email" type="email" placeholder="you@example.com"><div class="err" id="errEmail"></div></div>
+      <div class="row"><label for="topic">Тема</label>
+        <select id="topic"><option>Вопрос по сеансу</option><option>Возврат билета</option><option>Аренда зала</option><option>Другое</option></select></div>
+      <div class="row"><label for="msg">Сообщение</label><textarea id="msg" placeholder="Минимум 10 символов"></textarea><div class="err" id="errMsg"></div></div>
+      <button class="btn" type="submit">Отправить</button>
+      <div class="notice" id="formOk">Спасибо! Ваше сообщение принято (демо-режим, данные никуда не отправляются).</div>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <span>© 2026 Кинотеатр Lumière. Учебный проект по Web-программированию.</span>
+    <span>HTML5 · CSS3 · JavaScript</span>
+  </div>
+</footer>
+<script src="movies-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

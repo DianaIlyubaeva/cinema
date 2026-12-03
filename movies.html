@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Кинотеатр Lumière — афиша, расписание сеансов и онлайн-бронирование мест (учебный проект).">
+<title>Фильмы — Кинотеатр Lumière</title>
+<link rel="icon" href="images/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><img src="images/logo.svg" alt="Логотип"><b>Lumi<span>ère</span></b></a>
+    <button class="burger" id="burger" aria-label="Меню">☰</button>
+    <ul class="nav-links" id="navLinks"><li><a href="index.html">Главная</a></li><li><a href="movies.html" class="active">Фильмы</a></li><li><a href="schedule.html">Расписание</a></li><li><a href="contacts.html">Контакты</a></li></ul>
+  </div>
+</header>
+
+<main class="container">
+  <div class="page-title"><h1>Афиша</h1><p>Выберите фильм, чтобы посмотреть описание и сеансы.</p></div>
+  <div class="toolbar">
+    <input type="search" id="search" placeholder="Поиск по названию…" aria-label="Поиск">
+    <select id="genre" aria-label="Жанр"><option value="">Все жанры</option></select>
+    <select id="sort" aria-label="Сортировка">
+      <option value="rating">По рейтингу</option>
+      <option value="year">По году (новые)</option>
+      <option value="title">По названию А–Я</option>
+    </select>
+  </div>
+  <div class="count" id="count"></div>
+  <div class="grid" id="moviesGrid"></div>
+  <p class="empty" id="empty">Ничего не найдено. Попробуйте изменить запрос.</p>
+</main>
+<div class="modal" id="movieModal"><div class="modal-box" id="movieModalBox"></div></div>
+
+<footer>
+  <div class="container">
+    <span>© 2026 Кинотеатр Lumière. Учебный проект по Web-программированию.</span>
+    <span>HTML5 · CSS3 · JavaScript</span>
+  </div>
+</footer>
+<script src="movies-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

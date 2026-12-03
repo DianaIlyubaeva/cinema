@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Кинотеатр Lumière — афиша, расписание сеансов и онлайн-бронирование мест (учебный проект).">
+<title>Расписание — Кинотеатр Lumière</title>
+<link rel="icon" href="images/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><img src="images/logo.svg" alt="Логотип"><b>Lumi<span>ère</span></b></a>
+    <button class="burger" id="burger" aria-label="Меню">☰</button>
+    <ul class="nav-links" id="navLinks"><li><a href="index.html">Главная</a></li><li><a href="movies.html">Фильмы</a></li><li><a href="schedule.html" class="active">Расписание</a></li><li><a href="contacts.html">Контакты</a></li></ul>
+  </div>
+</header>
+
+<main class="container">
+  <div class="page-title"><h1>Расписание сеансов</h1><p>Выберите день и время, затем места в зале.</p></div>
+  <div class="days" id="days"></div>
+  <div id="sessions"></div>
+</main>
+<div class="modal" id="ticketModal">
+  <div class="modal-box single" id="ticketBox"></div>
+</div>
+
+<footer>
+  <div class="container">
+    <span>© 2026 Кинотеатр Lumière. Учебный проект по Web-программированию.</span>
+    <span>HTML5 · CSS3 · JavaScript</span>
+  </div>
+</footer>
+<script src="movies-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

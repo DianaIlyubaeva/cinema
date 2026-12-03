@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Кинотеатр Lumière — афиша, расписание сеансов и онлайн-бронирование мест (учебный проект).">
+<title>Главная — Кинотеатр Lumière</title>
+<link rel="icon" href="images/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><img src="images/logo.svg" alt="Логотип"><b>Lumi<span>ère</span></b></a>
+    <button class="burger" id="burger" aria-label="Меню">☰</button>
+    <ul class="nav-links" id="navLinks"><li><a href="index.html" class="active">Главная</a></li><li><a href="movies.html">Фильмы</a></li><li><a href="schedule.html">Расписание</a></li><li><a href="contacts.html">Контакты</a></li></ul>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <div class="container">
+    <span class="badge">Премьера недели</span>
+    <h1>Последняя звезда</h1>
+    <p>Тихая и красивая история о выборе и надежде. Сеансы каждый день — выберите время и забронируйте места онлайн.</p>
+    <div class="actions">
+      <a class="btn" href="schedule.html">Купить билет</a>
+      <button class="btn ghost" id="heroInfo" type="button">О фильме</button>
+    </div>
+  </div>
+</div>
+<section>
+  <div class="container">
+    <div class="sec-head"><h2>Сейчас в кино</h2><a href="movies.html">Все фильмы →</a></div>
+    <div class="grid" id="homeGrid"></div>
+  </div>
+</section>
+<section>
+  <div class="container">
+    <div class="sec-head"><h2>Почему Lumière</h2></div>
+    <div class="features">
+      <div class="feature"><b>🎬</b><h3>Современные залы</h3><p>Лазерная проекция и звук Dolby Atmos в каждом зале.</p></div>
+      <div class="feature"><b>🎟️</b><h3>Онлайн-бронь</h3><p>Выберите сеанс и места за пару кликов, без очередей.</p></div>
+      <div class="feature"><b>🍿</b><h3>Уютное кафе</h3><p>Попкорн, напитки и десерты прямо в фойе.</p></div>
+      <div class="feature"><b>📱</b><h3>Удобно с телефона</h3><p>Сайт адаптирован под любые экраны.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+<div class="modal" id="movieModal"><div class="modal-box" id="movieModalBox"></div></div>
+
+<footer>
+  <div class="container">
+    <span>© 2026 Кинотеатр Lumière. Учебный проект по Web-программированию.</span>
+    <span>HTML5 · CSS3 · JavaScript</span>
+  </div>
+</footer>
+<script src="movies-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
